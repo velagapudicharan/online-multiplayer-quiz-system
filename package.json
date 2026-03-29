@@ -1,0 +1,23 @@
+{
+  "name": "online-multiplayer-quiz-system",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer quiz application with leaderboard",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": ["quiz", "multiplayer", "realtime", "leaderboard", "socket.io"],
+  "author": "Developer",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
